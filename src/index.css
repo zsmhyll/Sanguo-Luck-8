@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Serif SC", ui-sans-serif, system-ui, sans-serif;
+  --font-calligraphy: "Ma Shan Zheng", cursive;
+}
+
+body {
+  @apply bg-[#e5e7eb] text-[#1a1a1a] overflow-hidden;
+  background-image: radial-gradient(#9ca3af 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+}
+
+.card-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+}
+
+.chinese-pattern-blue {
+  background-color: #001f3f;
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h20v20H0V0zm10 10l10 10L30 10 20 0 10 10zM20 20h20v20H20V20zm10 10l10 10L50 30 40 20 30 30z' fill='%23003366' fill-opacity='0.4' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
